@@ -1,4 +1,4 @@
-<img src="../assets/sh-logo.svg" alt="SH" width="72" align="left">
+<img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/sh-logo.svg" alt="SH" width="72" align="left">
 <br clear="all">
 
 # Sven Hotzkow
