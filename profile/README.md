@@ -1,4 +1,4 @@
-<img src="assets/sh-logo.svg" alt="SH" width="72" align="left">
+<img src="../assets/sh-logo.svg" alt="SH" width="72" align="left">
 <br clear="all">
 
 # Sven Hotzkow
