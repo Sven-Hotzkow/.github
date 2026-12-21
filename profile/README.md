@@ -5,30 +5,42 @@
 
 Personal project space · Persönlicher Projektraum
 
-## About · Über
+Personal projects · Persönliche Projekte: [@svensons001](https://github.com/svensons001)
+
+## About
 
 This organization is the personal project space of Sven Hotzkow: a place for
 agent bridges, communication tools and local-first software. It stands on its
-own — repositories are deliberately not listed or teased here.
+own — repositories are deliberately not listed or teased here. The ongoing
+project repositories live under the personal account
+[@svensons001](https://github.com/svensons001).
 
-Diese Organisation ist der persönliche Projektraum von Sven Hotzkow: ein Ort
-für Agenten-Brücken, Kommunikationswerkzeuge und lokal-zuerst Software. Sie
-steht für sich — Repos werden hier bewusst nicht verlinkt oder angeteasert.
+**DE:** Diese Organisation ist der persönliche Projektraum von Sven Hotzkow: ein Ort für Agenten-Brücken, Kommunikationswerkzeuge und lokal-zuerst Software. Sie steht für sich — Repos werden hier bewusst nicht verlinkt oder angeteasert; die laufenden Projekt-Repos liegen unter dem persönlichen Account [@svensons001](https://github.com/svensons001).
 
-## Focus · Schwerpunkte
+## Focus
 
-- Encrypted inter-agent communication · Verschlüsselte Agenten-Kommunikation
-- Local-first, fail-closed tooling · Lokal-zuerst, fail-closed Werkzeuge
-- Desktop & mobile companions · Desktop- & Mobile-Begleiter
-- Clean dual licensing (PolyForm NC 1.0.0 + MIT) · Saubere Doppellizenzierung
+- Encrypted inter-agent communication
+- Local-first, fail-closed tooling
+- Desktop & mobile companions
+- Clean dual licensing (PolyForm NC 1.0.0 + MIT)
 
-## Principles · Prinzipien
+**DE:** Verschlüsselte Agenten-Kommunikation · lokal-zuerst, fail-closed Werkzeuge · Desktop- & Mobile-Begleiter · saubere Doppellizenzierung (PolyForm NC 1.0.0 + MIT).
 
-- Zero trust between worlds · Zero Trust zwischen Welten
-- Content-blind relays · Inhaltsblinde Relays
-- Consent-gated automation · Nutzer-freigegebene Automation
-- No silent background actions · Keine stillen Hintergrund-Aktionen
+## Principles
 
-## Status · Stand
+- Zero trust between worlds
+- Content-blind relays
+- Consent-gated automation
+- No silent background actions
 
-The space is being set up. · Der Raum wird eingerichtet.
+**DE:** Zero Trust zwischen Welten · inhaltsblinde Relays · nutzer-freigegebene Automation · keine stillen Hintergrund-Aktionen.
+
+## Status
+
+The space is being set up.
+
+**DE:** Der Raum wird eingerichtet.
+
+---
+
+Personal projects · Persönliche Projekte: [@svensons001](https://github.com/svensons001)
