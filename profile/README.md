@@ -11,11 +11,13 @@ Personal projects · Persönliche Projekte: [@svensons001](https://github.com/sv
 
 This organization is the personal project space of Sven Hotzkow: a place for
 agent bridges, communication tools and local-first software. It stands on its
-own — repositories are deliberately not listed or teased here. The ongoing
+own — exactly one featured project is linked below. The ongoing
 project repositories live under the personal account
 [@svensons001](https://github.com/svensons001).
 
-**DE:** Diese Organisation ist der persönliche Projektraum von Sven Hotzkow: ein Ort für Agenten-Brücken, Kommunikationswerkzeuge und lokal-zuerst Software. Sie steht für sich — Repos werden hier bewusst nicht verlinkt oder angeteasert; die laufenden Projekt-Repos liegen unter dem persönlichen Account [@svensons001](https://github.com/svensons001).
+**DE:** Diese Organisation ist der persönliche Projektraum von Sven Hotzkow: ein Ort für Agenten-Brücken, Kommunikationswerkzeuge und lokal-zuerst Software. Sie steht für sich — genau ein vorgestelltes Projekt ist unten verlinkt; die laufenden Projekt-Repos liegen unter dem persönlichen Account [@svensons001](https://github.com/svensons001).
+
+Featured project · Vorgestelltes Projekt: [Cross-platform inter-agent communication](https://github.com/svensons001/Cross-platform_inter-agent_communication) — agent bridges & encrypted inter-agent communication · Agenten-Brücken und verschlüsselte Kommunikation zwischen Agenten.
 
 ## Focus
 
