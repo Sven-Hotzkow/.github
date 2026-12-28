@@ -44,7 +44,7 @@
 
   <tr>
     <td align="center" colspan="2" valign="middle">
-      <a href="https://github.com/svensons001/clowy"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-clowy.svg?v=2" width="280" alt="Clowy"></a>
+      <a href="https://github.com/svensons001/clowy"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-clowy.svg?v=3" width="280" alt="Clowy"></a>
     </td>
   </tr>
 </table>
