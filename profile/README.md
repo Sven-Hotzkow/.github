@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/sh-logo.svg" width="88" alt="SH">
+  <img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/sh-logo.svg" width="88" alt="SH">
 </p>
 
 <h1 align="center">Sven Hotzkow</h1>
@@ -62,17 +62,17 @@ Eine vierte, *Nachtstrom* (Dark EBM / Darkwave), hat noch kein Cover.
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://sven-hotzkow.github.io/"><img src="assets/music/eop-480.jpg" width="240" alt="Empire of Pain"></a><br>
+      <a href="https://sven-hotzkow.github.io/"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/music/eop-480.jpg" width="240" alt="Empire of Pain"></a><br>
       <b><a href="https://github.com/svensons001/Empire-of-Pain">Empire of Pain</a></b><br>
       <sub>UK underground drum'n'bass</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://sven-hotzkow.github.io/"><img src="assets/music/aft-480.jpg" width="240" alt="Afterlife"></a><br>
+      <a href="https://sven-hotzkow.github.io/"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/music/aft-480.jpg" width="240" alt="Afterlife"></a><br>
       <b><a href="https://github.com/svensons001/Afterlife">Afterlife</a></b><br>
       <sub>Synthpop</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://sven-hotzkow.github.io/"><img src="assets/music/raum-480.jpg" width="240" alt="Raumdruck III"></a><br>
+      <a href="https://sven-hotzkow.github.io/"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/music/raum-480.jpg" width="240" alt="Raumdruck III"></a><br>
       <b><a href="https://github.com/svensons001/Raumdruck-III">Raumdruck III</a></b><br>
       <sub>Minimal pressure</sub>
     </td>
