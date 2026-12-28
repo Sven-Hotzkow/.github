@@ -43,8 +43,11 @@
   </tr>
 
   <tr>
-    <td align="center" colspan="2" valign="middle">
+    <td align="center" width="50%" valign="middle">
       <a href="https://github.com/svensons001/clowy"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-clowy.svg?v=4" width="280" alt="Clowy"></a>
+    </td>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://github.com/svensons001"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-sven.svg?v=1" width="280" alt="Sven Hotzkow"></a>
     </td>
   </tr>
 </table>
