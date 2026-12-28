@@ -2,8 +2,6 @@
   <a href="https://github.com/svensons001"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/banner-clowy-silver.jpg?v=1" width="100%" alt="Clowy - silver banner"></a>
 </p>
 
-<h1 align="center">Sven Hotzkow</h1>
-
 <p align="center">
   <sub>Agent bridges · encrypted communication · local-first tools</sub><br>
   <sub>Agenten-Brücken · verschlüsselte Kommunikation · lokal-zuerst Werkzeuge</sub>
