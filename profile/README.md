@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://github.com/svensons001"><img src="https://img.shields.io/badge/Code-@svensons001-181717?logo=github&logoColor=white" alt="Code"></a>
   <a href="https://www.facebook.com/svenhotzkow"><img src="https://img.shields.io/badge/Facebook-svenhotzkow-1877F2?logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://x.com/svensons001"><img src="https://img.shields.io/badge/X-@svensons001-000000?logo=x&logoColor=white" alt="X"></a>
   <a href="https://www.youtube.com/@SvenHotzkow"><img src="https://img.shields.io/badge/YouTube-@SvenHotzkow-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.instagram.com/svensons001/"><img src="https://img.shields.io/badge/Instagram-svensons001-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
@@ -36,16 +37,22 @@ Active development happens under [@svensons001](https://github.com/svensons001).
 
 ## Projects · Projekte
 
-| Project | What it does | Stack |
+| Project | What it does | Built with |
 |---|---|---|
-| [clowy](https://github.com/svensons001/clowy) | Agent platform — our fork of OpenClaw, with a native voice pass | TypeScript |
-| [Cross-platform inter-agent communication](https://github.com/svensons001/Cross-platform_inter-agent_communication) | Notes on connecting agents across platforms | Docs |
-| [Muse_Bridge](https://github.com/svensons001/Muse_Bridge) | Android companion linking OpenClaw to Meta's Muse app | Kotlin |
-| [OC_CHAT](https://github.com/svensons001/OC_CHAT) | Decentralised Android chat between OpenClaw instances | Kotlin |
-| [Clowy_LoRA](https://github.com/svensons001/Clowy_LoRA) | LoRA adapter giving a small local model a personal writing voice | Jinja |
-| [OpenWork_Context_Ring](https://github.com/svensons001/OpenWork_Context_Ring) | Context ring for the OpenWork desktop app | JavaScript |
-| [ClawMuse_MCP](https://github.com/svensons001/ClawMuse_MCP) | stdio MCP server for bounded Muse Spark requests | JavaScript |
-| [OpenClaw-OneMillion-Context](https://github.com/svensons001/OpenClaw-OneMillion-Context) | Context kit for OpenClaw on Ollama | Shell |
+| **[clowy](https://github.com/svensons001/clowy)** | Agent platform — our fork of OpenClaw, with a native voice pass | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> |
+| **[Cross-platform inter-agent communication](https://github.com/svensons001/Cross-platform_inter-agent_communication)** | Notes on connecting agents across platforms | <img src="https://img.shields.io/badge/Docs-4B5563?style=flat-square&logo=markdown&logoColor=white" alt="Docs"> |
+| **[Muse_Bridge](https://github.com/svensons001/Muse_Bridge)** | Android companion linking OpenClaw to Meta's Muse app | <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> |
+| **[OC_CHAT](https://github.com/svensons001/OC_CHAT)** | Decentralised Android chat between OpenClaw instances | <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> |
+| **[Clowy_LoRA](https://github.com/svensons001/Clowy_LoRA)** | LoRA adapter giving a small local model a personal writing voice | <img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-8B5CF6?style=flat-square" alt="LoRA"> |
+| **[OpenWork_Context_Ring](https://github.com/svensons001/OpenWork_Context_Ring)** | Context ring for the OpenWork desktop app | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> |
+| **[ClawMuse_MCP](https://github.com/svensons001/ClawMuse_MCP)** | stdio MCP server for bounded Muse Spark requests | <img src="https://img.shields.io/badge/MCP-0A0A0A?style=flat-square&logo=json&logoColor=white" alt="MCP"> |
+| **[OpenClaw-OneMillion-Context](https://github.com/svensons001/OpenClaw-OneMillion-Context)** | Context kit for OpenClaw on Ollama | <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell"> |
+
+Experiments, container templates and notes — the other ~50 repositories — live under
+[@svensons001](https://github.com/svensons001).
+
+**DE:** Experimente, Container-Vorlagen und Notizen — die übrigen rund 50 Repos —
+liegen unter [@svensons001](https://github.com/svensons001).
 
 ---
 
