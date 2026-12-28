@@ -26,7 +26,7 @@
 <table>
   <tr>
     <td align="center" width="50%" valign="middle">
-      <a href="https://openclaw.ai"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-openclaw.svg?v=1" width="280" alt="OpenClaw"></a>
+      <a href="https://openclaw.ai"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-openclaw.svg?v=2" width="280" alt="OpenClaw"></a>
     </td>
     <td align="center" width="50%" valign="middle">
       <a href="https://artificialpersona.org"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-artificial-persona.svg?v=3" width="280" alt="Artificial Persona"></a>

@@ -17,11 +17,10 @@
 
   <g transform="translate(24 24)">
     <rect width="52" height="52" rx="14" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.22"/>
-    <path d="M18 34 C18 22 24 16 26 16 C28 16 34 22 34 34 Z" fill="#FECACA"/>
-    <path d="M14 30 C14 24 16 21 17 20" fill="none" stroke="#FECACA" stroke-width="3" stroke-linecap="round"/>
-    <path d="M38 30 C38 24 36 21 35 20" fill="none" stroke="#FECACA" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="23" cy="26" r="2" fill="#7F1D1D"/>
-    <circle cx="29" cy="26" r="2" fill="#7F1D1D"/>
+    <path d="M16 36 C14 27 17 20 22 16" fill="none" stroke="#FECACA" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M26 34 C26 25 26 19 26 14" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M36 36 C38 27 35 20 30 16" fill="none" stroke="#FECACA" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M14 38 C20 41 32 41 38 38" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-opacity="0.85"/>
   </g>
 
   <text x="24" y="114" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">OpenClaw</text>
