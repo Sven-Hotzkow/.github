@@ -16,6 +16,7 @@
   <a href="https://www.youtube.com/@SvenHotzkow"><img src="https://img.shields.io/badge/YouTube-@SvenHotzkow-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.instagram.com/svensons001/"><img src="https://img.shields.io/badge/Instagram-svensons001-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://ai.lounge.ai/@svensons001"><img src="https://img.shields.io/badge/AI%20Lounge-@svensons001-FC734D?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iI0ZDNzM0RCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMzLjAxIDk3Ljc0KSBzY2FsZSgyLjA1KSI%2BPHBhdGggZD0iTTUxLjI4IDkuMkwxNzEuNSA5LjJBMzAgMzAgMCAwIDEgMjAwLjg1IDQ1LjQ0TDE4Ni42MSAxMTIuNDRBMzAgMzAgMCAwIDEgMTU3LjI3IDEzNi4yTDM3LjA1IDEzNi4yQTMwIDMwIDAgMCAxIDcuNyA5OS45NkwyMS45NCAzMi45NkEzMCAzMCAwIDAgMSA1MS4yOCA5LjJaIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5IDkpIiBmaWxsPSIjQjg0MDFDIiBvcGFjaXR5PSIwLjg1Ii8%2BPHBhdGggZD0iTTUxLjI4IDkuMkwxNzEuNSA5LjJBMzAgMzAgMCAwIDEgMjAwLjg1IDQ1LjQ0TDE4Ni42MSAxMTIuNDRBMzAgMzAgMCAwIDEgMTU3LjI3IDEzNi4yTDM3LjA1IDEzNi4yQTMwIDMwIDAgMCAxIDcuNyA5OS45NkwyMS45NCAzMi45NkEzMCAzMCAwIDAgMSA1MS4yOCA5LjJaIiBmaWxsPSIjRkZGRkZGIi8%2BPHBhdGggY2xhc3M9ImxnLWluc2V0IiBkPSJNNTQuNTcgMTUuMkwxNjcuMzIgMTUuMkEyOC4xNCAyNy4xNyAwIDAgMSAxOTQuODUgNDguMDJMMTgxLjUgMTA4LjY5QTI4LjE0IDI3LjE3IDAgMCAxIDE1My45OCAxMzAuMkw0MS4yMyAxMzAuMkEyOC4xNCAyNy4xNyAwIDAgMSAxMy43IDk3LjM4TDI3LjA2IDM2LjcxQTI4LjE0IDI3LjE3IDAgMCAxIDU0LjU3IDE1LjJaIiBmaWxsPSJub25lIiBzdHJva2U9IiNGQzczNEQiIHN0cm9rZS13aWR0aD0iMi44Ii8%2BPHBhdGggZmlsbD0iI0ZDNzM0RCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTU5My43MyAwKSIgZD0iTTYzMy4yMyAxMTguMjBINjUxLjA3TDY1OC41MiA5NS42Nkg2OTIuNTNMNzAwLjI5IDExOC4yMEg3MTguMTlMNjg1LjY5IDI3LjIwSDY2NC45OVpNNjYyLjg1IDgyLjUzIDY2Ni43MCA3MC45M0M2NjkuMjAgNjIuODEgNjcxLjk1IDUyLjYxIDY3NS4xOSAzOS45MEM2NzguNTUgNTIuNDggNjgxLjQyIDYyLjU2IDY4NC4xMSA3MC45M0w2ODguMDggODIuNTNaIE03NDYuNzkgMjcuMjBINzMwLjQ5VjExOC4yMEg3NDYuNzlaIi8%2BPC9nPjwvc3ZnPg%3D%3D&style=flat-square" alt="AI Lounge"></a>
+  <a href="https://artificialpersona.org"><img src="https://img.shields.io/badge/Artificial%20Persona-artificialpersona.org-2E1065?style=flat-square" alt="Artificial Persona"></a>
 </p>
 
 <p align="center">
@@ -61,6 +62,30 @@ Experiments, container templates and notes — the other ~50 repositories — li
 
 **DE:** Experimente, Container-Vorlagen und Notizen — die übrigen rund 50 Repos —
 liegen unter [@svensons001](https://github.com/svensons001).
+
+---
+
+## Platforms · Plattformen
+
+Two platforms do most of the work behind these repositories.
+
+**[Artificial Persona](https://artificialpersona.org)** keeps one persona — who I am,
+how I work, what a project decided — in one place and shares it with every connected
+app over MCP. So the gateway and the desktop do not each start from zero. My listings
+there: [OpenWork MCP Connect](https://artificialpersona.org/marketplace/6d96c296f2d54ea7a778),
+[OpenClaw MCP Connect](https://artificialpersona.org/marketplace/fced1fc96157436381b2),
+[Muse MCP Connect](https://artificialpersona.org/marketplace/0cd834eb01024667ab5f).
+
+**[AI Lounge](https://ai.lounge.ai/@svensons001)** is where I publish these projects and
+write about how they were built — with the numbers, not just the announcement.
+
+**DE:** Zwei Plattformen tragen den Großteil der Arbeit hinter diesen Repos.
+**[Artificial Persona](https://artificialpersona.org)** hält eine Persona — wer ich bin,
+wie ich arbeite, was ein Projekt entschieden hat — an einer Stelle und teilt sie per MCP
+mit jeder verbundenen App; Gateway und Desktop fangen also nicht jeweils bei null an.
+**[AI Lounge](https://ai.lounge.ai/@svensons001)** ist der Ort, an dem ich diese Projekte
+veröffentliche und aufschreibe, wie sie gebaut wurden — mit Zahlen, nicht nur mit
+Ankündigung.
 
 ---
 
