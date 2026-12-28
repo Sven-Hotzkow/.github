@@ -25,14 +25,19 @@
 
 <table>
   <tr>
-    <td align="center" width="33%" valign="middle">
-      <a href="https://artificialpersona.org"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-artificial-persona.svg?v=2" width="190" alt="Artificial Persona"></a>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://openclaw.ai"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-openclaw.svg?v=1" width="280" alt="OpenClaw"></a>
     </td>
-    <td align="center" width="33%" valign="middle">
-      <a href="https://ai.lounge.ai/@svensons001"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-ai-lounge.svg?v=2" width="190" alt="AI Lounge"></a>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://artificialpersona.org"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-artificial-persona.svg?v=3" width="280" alt="Artificial Persona"></a>
     </td>
-    <td align="center" width="33%" valign="middle">
-      <a href="https://ollama.com"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-ollama.svg?v=2" width="190" alt="Ollama"></a>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://ai.lounge.ai/@svensons001"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-ai-lounge.svg?v=3" width="280" alt="AI Lounge"></a>
+    </td>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://ollama.com"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-ollama.svg?v=3" width="280" alt="Ollama"></a>
     </td>
   </tr>
 </table>
