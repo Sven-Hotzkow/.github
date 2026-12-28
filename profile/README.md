@@ -51,27 +51,29 @@ Active development happens under [@svensons001](https://github.com/svensons001).
 
 ## Music · Musik
 
-Three of my own releases, each with a small player page inside the repository.
+Three of my own releases. All three players sit on one page:
+**[▶ sven-hotzkow.github.io](https://sven-hotzkow.github.io/)**
 A fourth, *Nachtstrom* (dark EBM / darkwave), has no cover artwork yet.
 
-**DE:** Drei eigene Veröffentlichungen, jeweils mit kleiner Player-Seite im Repo.
+**DE:** Drei eigene Veröffentlichungen. Alle drei Player stehen auf einer Seite:
+**[▶ sven-hotzkow.github.io](https://sven-hotzkow.github.io/)** ·
 Eine vierte, *Nachtstrom* (Dark EBM / Darkwave), hat noch kein Cover.
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://github.com/svensons001/Empire-of-Pain"><img src="assets/music/eop-480.jpg" width="240" alt="Empire of Pain"></a><br>
-      <b>Empire of Pain</b><br>
+      <a href="https://sven-hotzkow.github.io/"><img src="assets/music/eop-480.jpg" width="240" alt="Empire of Pain"></a><br>
+      <b><a href="https://github.com/svensons001/Empire-of-Pain">Empire of Pain</a></b><br>
       <sub>UK underground drum'n'bass</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/svensons001/Afterlife"><img src="assets/music/aft-480.jpg" width="240" alt="Afterlife"></a><br>
-      <b>Afterlife</b><br>
+      <a href="https://sven-hotzkow.github.io/"><img src="assets/music/aft-480.jpg" width="240" alt="Afterlife"></a><br>
+      <b><a href="https://github.com/svensons001/Afterlife">Afterlife</a></b><br>
       <sub>Synthpop</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/svensons001/Raumdruck-III"><img src="assets/music/raum-480.jpg" width="240" alt="Raumdruck III"></a><br>
-      <b>Raumdruck III</b><br>
+      <a href="https://sven-hotzkow.github.io/"><img src="assets/music/raum-480.jpg" width="240" alt="Raumdruck III"></a><br>
+      <b><a href="https://github.com/svensons001/Raumdruck-III">Raumdruck III</a></b><br>
       <sub>Minimal pressure</sub>
     </td>
   </tr>
