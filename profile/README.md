@@ -44,7 +44,10 @@ Active development happens under [@svensons001](https://github.com/svensons001).
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[clowy](https://github.com/svensons001/clowy)** | Agent platform — our fork of OpenClaw, with a native voice pass | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> |
+| **[clowy](https://github.com/svensons001/clowy)** | Our fork of OpenClaw — the `clowy/` directory holds the assistant’s identity, rules, user model and 108 skills, and nothing else | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> |
+| **[openclaw-voice-pass](https://github.com/svensons001/openclaw-voice-pass)** | The voice pass as a standalone module: a second model rewrites the finished final reply — 21 tests | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> |
+| **[OpenWork_MCP_Connect](https://github.com/svensons001/OpenWork_MCP_Connect)** | OpenClaw to OpenWork over MCP on SSH stdio, no open port | <img src="https://img.shields.io/badge/MCP-0A0A0A?style=flat-square&logo=json&logoColor=white" alt="MCP"> |
+| **[OpenClaw_MCP_Connect](https://github.com/svensons001/OpenClaw_MCP_Connect)** | OpenWork to OpenClaw over MCP on SSH stdio, no open port | <img src="https://img.shields.io/badge/MCP-0A0A0A?style=flat-square&logo=json&logoColor=white" alt="MCP"> |
 | **[Cross-platform inter-agent communication](https://github.com/svensons001/Cross-platform_inter-agent_communication)** | Notes on connecting agents across platforms | <img src="https://img.shields.io/badge/Docs-4B5563?style=flat-square&logo=markdown&logoColor=white" alt="Docs"> |
 | **[Muse_Bridge](https://github.com/svensons001/Muse_Bridge)** | Android companion linking OpenClaw to Meta's Muse app | <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> |
 | **[OC_CHAT](https://github.com/svensons001/OC_CHAT)** | Decentralised Android chat between OpenClaw instances | <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> |
@@ -58,6 +61,31 @@ Experiments, container templates and notes — the other ~50 repositories — li
 
 **DE:** Experimente, Container-Vorlagen und Notizen — die übrigen rund 50 Repos —
 liegen unter [@svensons001](https://github.com/svensons001).
+
+---
+
+## Voice pass · Stimm-Pass
+
+The primary model does the work — tools, numbers, facts. A second, smaller model
+shapes the finished text afterwards, so an agent keeps what it worked out and still
+sounds like itself. Only final replies are touched: code blocks, tables, link-heavy
+replies, oversized answers and error texts stay byte-identical, and every failure
+fails open to the original.
+
+Proposed upstream in [openclaw#234229](https://github.com/openclaw/openclaw/pull/234229);
+running in my own deployment with nine agents and a median rewrite of 1.28 s. The
+extracted implementation is
+[openclaw-voice-pass](https://github.com/svensons001/openclaw-voice-pass), listed on
+[AI Lounge](https://ai.lounge.ai/member-products/openclaw-voice-pass).
+
+**DE:** Das Primärmodell macht die Arbeit — Tools, Zahlen, Fakten. Ein zweites,
+kleineres Modell formt danach den fertigen Text, damit ein Agent behält, was er
+erarbeitet hat, und trotzdem nach sich selbst klingt. Angefasst werden nur
+Final-Antworten: Code-Blöcke, Tabellen, linklastige Antworten, zu lange Antworten
+und Fehlertexte bleiben zeichengleich, und jeder Fehlschlag fällt auf das Original
+zurück. Vorgeschlagen upstream in
+[openclaw#234229](https://github.com/openclaw/openclaw/pull/234229); läuft in meinem
+eigenen Betrieb mit neun Agenten, Median 1,28 s.
 
 ---
 
