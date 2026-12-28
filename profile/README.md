@@ -1,48 +1,80 @@
-<img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/sh-logo.svg" alt="SH" width="72" align="left">
-<br clear="all">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/sh-logo.svg" width="88" alt="SH">
+</p>
 
-# Sven Hotzkow
+<h1 align="center">Sven Hotzkow</h1>
 
-Personal project space · Persönlicher Projektraum
+<p align="center">
+  <em>Agent bridges · encrypted communication · local-first tools</em><br>
+  <sub>Agenten-Brücken · verschlüsselte Kommunikation · lokal-zuerst Werkzeuge</sub>
+</p>
 
-Personal projects · Persönliche Projekte: [@svensons001](https://github.com/svensons001)
-
-## About
-
-This organization is the personal project space of Sven Hotzkow: a place for
-agent bridges, communication tools and local-first software. It stands on its
-own — exactly one featured project is linked below. The ongoing
-project repositories live under the personal account
-[@svensons001](https://github.com/svensons001).
-
-**DE:** Diese Organisation ist der persönliche Projektraum von Sven Hotzkow: ein Ort für Agenten-Brücken, Kommunikationswerkzeuge und lokal-zuerst Software. Sie steht für sich — genau ein vorgestelltes Projekt ist unten verlinkt; die laufenden Projekt-Repos liegen unter dem persönlichen Account [@svensons001](https://github.com/svensons001).
-
-Featured project · Vorgestelltes Projekt: [Cross-platform inter-agent communication](https://github.com/svensons001/Cross-platform_inter-agent_communication) — agent bridges & encrypted inter-agent communication · Agenten-Brücken und verschlüsselte Kommunikation zwischen Agenten.
-
-## Focus
-
-- Encrypted inter-agent communication
-- Local-first, fail-closed tooling
-- Desktop & mobile companions
-- Clean dual licensing (PolyForm NC 1.0.0 + MIT)
-
-**DE:** Verschlüsselte Agenten-Kommunikation · lokal-zuerst, fail-closed Werkzeuge · Desktop- & Mobile-Begleiter · saubere Doppellizenzierung (PolyForm NC 1.0.0 + MIT).
-
-## Principles
-
-- Zero trust between worlds
-- Content-blind relays
-- Consent-gated automation
-- No silent background actions
-
-**DE:** Zero Trust zwischen Welten · inhaltsblinde Relays · nutzer-freigegebene Automation · keine stillen Hintergrund-Aktionen.
-
-## Status
-
-The space is being set up.
-
-**DE:** Der Raum wird eingerichtet.
+<p align="center">
+  <a href="https://github.com/svensons001"><img src="https://img.shields.io/badge/Code-@svensons001-181717?logo=github&logoColor=white" alt="Code"></a>
+  <a href="https://www.youtube.com/@SvenHotzkow"><img src="https://img.shields.io/badge/YouTube-@SvenHotzkow-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.instagram.com/svensons001/"><img src="https://img.shields.io/badge/Instagram-svensons001-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
 ---
 
-Personal projects · Persönliche Projekte: [@svensons001](https://github.com/svensons001)
+## What this is · Was das ist
+
+A curated space for the things worth showing: software that connects systems
+without handing them the keys. Everything is built around one constraint — the
+relay, the bridge and the agent must not need to understand the content they
+carry.
+
+**DE:** Ein aufgeräumter Ort für das, was sich zeigen lässt: Software, die Systeme
+verbindet, ohne ihnen die Schlüssel zu geben. Alles folgt derselben Leitplanke —
+Relay, Bridge und Agent müssen den Inhalt nicht verstehen, den sie tragen.
+
+All active development happens under
+[@svensons001](https://github.com/svensons001).
+**DE:** Die laufende Entwicklung liegt unter [@svensons001](https://github.com/svensons001).
+
+---
+
+## Projects · Projekte
+
+| Project | What it does | Stack |
+|---|---|---|
+| [clowy](https://github.com/svensons001/clowy) | Agent platform — our fork of OpenClaw, with a native voice pass | TypeScript |
+| [Cross-platform inter-agent communication](https://github.com/svensons001/Cross-platform_inter-agent_communication) | Many agents, many platforms, one encrypted bridge | Docs |
+| [Muse_Bridge](https://github.com/svensons001/Muse_Bridge) | Android companion linking OpenClaw to Meta's Muse app | Kotlin |
+| [OC_CHAT](https://github.com/svensons001/OC_CHAT) | Decentralised Android chat between OpenClaw instances, encrypted | Kotlin |
+| [Clowy_LoRA](https://github.com/svensons001/Clowy_LoRA) | LoRA adapter that gives a small model a personal writing voice | Jinja |
+| [OpenWork_Context_Ring](https://github.com/svensons001/OpenWork_Context_Ring) | Live context ring for the OpenWork desktop app | JavaScript |
+| [ClawMuse_MCP](https://github.com/svensons001/ClawMuse_MCP) | stdio MCP server for bounded Muse Spark requests | JavaScript |
+| [OpenClaw-OneMillion-Context](https://github.com/svensons001/OpenClaw-OneMillion-Context) | 1M-token context kit for OpenClaw on Ollama | Shell |
+
+### Music · Musik
+
+Three of my own releases, each with a small player page built into the repo:
+[Empire of Pain](https://github.com/svensons001/Empire-of-Pain) (UK underground
+drum'n'bass) · [Afterlife](https://github.com/svensons001/Afterlife) (synthpop) ·
+[Raumdruck III](https://github.com/svensons001/Raumdruck-III) (minimal pressure).
+
+**DE:** Drei eigene Veröffentlichungen, jeweils mit kleiner Player-Seite im Repo.
+
+---
+
+## How I work · Wie ich arbeite
+
+- **Zero trust between worlds** — bridges terminate; they don't bridge blindly.
+  **DE:** Zero Trust zwischen Welten — Brücken terminieren, sie brücken nicht blind.
+- **Content-blind relays** — what passes through stays unread.
+  **DE:** Inhaltsblinde Relays — was durchläuft, bleibt ungelesen.
+- **Consent-gated automation** — nothing happens silently in the background.
+  **DE:** Nutzer-freigegebene Automation — nichts passiert still im Hintergrund.
+- **Fail closed** — the safe default wins over convenience.
+  **DE:** Fail closed — der sichere Standard schlägt Bequemlichkeit.
+
+---
+
+## Licensing · Lizenzierung
+
+Code: **MIT, © 2026 Sven Hotzkow** — unless the repository says otherwise.
+Creative work and music: **PolyForm Noncommercial 1.0.0**.
+
+**DE:** Code MIT, kreative Arbeiten und Musik PolyForm Noncommercial — sofern im
+jeweiligen Repo nicht anders angegeben.
