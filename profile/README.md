@@ -23,11 +23,16 @@
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsvensons001&query=%24.public_repos&label=repositories&color=2b3137&logo=github&logoColor=white&style=flat-square" alt="Repositories">
 </p>
 
-<p align="center">
-  <a href="https://artificialpersona.org"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-artificial-persona.svg" width="392" alt="Artificial Persona"></a>
-  &nbsp;
-  <a href="https://ai.lounge.ai/@svensons001"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-ai-lounge.svg" width="392" alt="AI Lounge"></a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://artificialpersona.org"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-artificial-persona.svg" width="286" alt="Artificial Persona"></a>
+    </td>
+    <td align="center" width="50%" valign="middle">
+      <a href="https://ai.lounge.ai/@svensons001"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-ai-lounge.svg" width="286" alt="AI Lounge"></a>
+    </td>
+  </tr>
+</table>
 
 
 ---
