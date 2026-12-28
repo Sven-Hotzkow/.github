@@ -25,11 +25,14 @@
 
 <table>
   <tr>
-    <td align="center" width="50%" valign="middle">
-      <a href="https://artificialpersona.org"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-artificial-persona.svg" width="286" alt="Artificial Persona"></a>
+    <td align="center" width="33%" valign="middle">
+      <a href="https://artificialpersona.org"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-artificial-persona.svg" width="186" alt="Artificial Persona"></a>
     </td>
-    <td align="center" width="50%" valign="middle">
-      <a href="https://ai.lounge.ai/@svensons001"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-ai-lounge.svg" width="286" alt="AI Lounge"></a>
+    <td align="center" width="33%" valign="middle">
+      <a href="https://ai.lounge.ai/@svensons001"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-ai-lounge.svg" width="186" alt="AI Lounge"></a>
+    </td>
+    <td align="center" width="33%" valign="middle">
+      <a href="https://ollama.com"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-ollama.svg" width="186" alt="Ollama"></a>
     </td>
   </tr>
 </table>
