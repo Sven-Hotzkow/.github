@@ -1,31 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="AI Lounge">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="170" viewBox="0 0 360 170" role="img" aria-label="AI Lounge">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FC734D"/>
       <stop offset="0.55" stop-color="#E85A34"/>
       <stop offset="1" stop-color="#A93A18"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.2" cy="0.1" r="0.9">
+    <radialGradient id="glow" cx="0.16" cy="0.1" r="0.9">
       <stop offset="0" stop-color="#FFD9C9" stop-opacity="0.45"/>
       <stop offset="1" stop-color="#FFD9C9" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" fill-opacity="0.18"/>
-    </pattern>
   </defs>
 
-  <rect width="480" height="220" rx="18" fill="url(#bg)"/>
-  <rect width="480" height="220" rx="18" fill="url(#dots)"/>
-  <rect width="480" height="220" rx="18" fill="url(#glow)"/>
-  <rect x="0.75" y="0.75" width="478.5" height="218.5" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <rect width="360" height="170" rx="16" fill="url(#bg)"/>
+  <rect width="360" height="170" rx="16" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="358.5" height="168.5" rx="15.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.16"/>
 
-  <g transform="translate(36 42)">
-    <rect width="44" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.24"/>
-    <path d="M13 30 L22 15 L31 30 Z" fill="#FFFFFF" fill-opacity="0.92"/>
-    <rect x="11" y="33" width="22" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.75"/>
-  </g>
+  <g transform="translate(24 24)"><rect width="52" height="52" rx="14" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.24"/><path d="M15 36 L26 17 L37 36 Z" fill="#FFFFFF" fill-opacity="0.92"/><rect x="14" y="39" width="24" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.75"/></g>
 
-  <text x="36" y="126" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="700" fill="#FFFFFF">AI Lounge</text>
-  <text x="36" y="158" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#FFE7DE">Where I publish what I build.</text>
-  <text x="36" y="192" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="1.6" fill="#FFFFFF" fill-opacity="0.68">AI.LOUNGE.AI/@SVENSONS001</text>
+  <text x="24" y="114" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">AI Lounge</text>
+  <text x="24" y="142" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#FFE7DE">Where I publish what I build.</text>
 </svg>
