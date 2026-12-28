@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/svensons001"><img src="https://img.shields.io/badge/Code-@svensons001-181717?logo=github&logoColor=white" alt="Code"></a>
+  <a href="https://www.facebook.com/svenhotzkow"><img src="https://img.shields.io/badge/Facebook-svenhotzkow-1877F2?logo=facebook&logoColor=white" alt="Facebook"></a>
   <a href="https://www.youtube.com/@SvenHotzkow"><img src="https://img.shields.io/badge/YouTube-@SvenHotzkow-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.instagram.com/svensons001/"><img src="https://img.shields.io/badge/Instagram-svensons001-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
