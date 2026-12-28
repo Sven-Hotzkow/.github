@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/sh-logo.svg" width="88" alt="SH">
+  <a href="https://github.com/svensons001"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/banner-clowy-silver.jpg?v=1" width="100%" alt="Clowy - silver banner"></a>
 </p>
 
 <h1 align="center">Sven Hotzkow</h1>
