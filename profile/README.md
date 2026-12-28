@@ -15,6 +15,7 @@
   <a href="https://x.com/svensons001"><img src="https://img.shields.io/badge/X-@svensons001-000000?logo=x&logoColor=white" alt="X"></a>
   <a href="https://www.youtube.com/@SvenHotzkow"><img src="https://img.shields.io/badge/YouTube-@SvenHotzkow-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.instagram.com/svensons001/"><img src="https://img.shields.io/badge/Instagram-svensons001-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://ai.lounge.ai/@svensons001"><img src="https://img.shields.io/badge/AI%20Lounge-@svensons001-6D28D9?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZmlsbD0nI2ZmZicgZD0nTTQgMjBWNGgzbDUgOCA1LThoM3YxNmgtM1Y5LjVsLTUgOC01LThWMjB6Jy8%2BPC9zdmc%2B&logoColor=white&style=flat-square" alt="AI Lounge"></a>
 </p>
 
 <p align="center">
