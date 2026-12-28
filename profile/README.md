@@ -23,7 +23,8 @@
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsvensons001&query=%24.public_repos&label=repositories&color=2b3137&logo=github&logoColor=white&style=flat-square" alt="Repositories">
 </p>
 
-<table>
+<div align="center">
+<table width="100%">
   <tr>
     <td align="center" width="50%" valign="middle">
       <a href="https://openclaw.ai"><img src="https://raw.githubusercontent.com/Sven-Hotzkow/.github/main/assets/card-openclaw.svg?v=2" width="280" alt="OpenClaw"></a>
@@ -41,6 +42,7 @@
     </td>
   </tr>
 </table>
+</div>
 
 
 ---
