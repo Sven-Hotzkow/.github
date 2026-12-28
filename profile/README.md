@@ -17,6 +17,11 @@
   <a href="https://www.instagram.com/svensons001/"><img src="https://img.shields.io/badge/Instagram-svensons001-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsvensons001&query=%24.public_repos&label=public%20repos&color=2b3137&logo=github&logoColor=white&style=flat-square" alt="Public repositories">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2FSven-Hotzkow&query=%24.public_repos&label=in%20this%20org&color=2b3137&logo=github&logoColor=white&style=flat-square" alt="Repositories in this organization">
+</p>
+
 ---
 
 ## What this is · Was das ist
